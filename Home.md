@@ -8,7 +8,7 @@ Library Commander cleans up a messy Apple Music library — missing metadata, or
 
 ## What it does
 
-Library Commander is the grown-up, legit successor to the pre-App-Store era audio-file management tools (SongSergeant and the like), rebuilt for the modern Apple Music world. Instead of moving .mp3 files around on disk, it operates on the entries inside your Apple Music library:
+Library Commander operates on the entries inside your Apple Music library rather than raw audio files on disk:
 
 - Surveys your library and reports cloud status, metadata gaps, and playlist sprawl.
 - Runs an **Apple Music Scan** that queries the iTunes Search catalog for each uploaded or problem-state track, overwrites the metadata with Apple's canonical values, then copies + re-imports the file so Apple's own matching can finally assign a proper Apple Music ID.
