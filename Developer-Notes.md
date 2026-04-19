@@ -111,7 +111,6 @@ Operates on the residue left after Apple Music Scan finishes. For each track:
 
 - 18pt minimum font height (iPad readability standard)
 - 100% black or 100% white contrast (no opacity tricks)
-- Packages bare bones — no fonts or aesthetic control, app owns UI
 - Auto-build after code changes, provide commit message unchased
 - Sync DeveloperNotes to wiki Developer-Notes.md after every change
 - Don't touch working code outside the task scope (ain't broke rule)
